@@ -19,7 +19,7 @@ If you don't know what to do, join our Discord and ask for help.
 - [Cooking for Blockheads](https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads) 🡆 [Issue Page](https://github.com/TwelveIterations/CookingForBlockheads/issues/) [⚡](https://github.com/TwelveIterations/CookingForBlockheads/issues/new/choose)
 - [CorgiLib](https://www.curseforge.com/minecraft/mc-mods/corgilib) 🡆 [Issue Page](https://github.com/CorgiTaco-MC/CorgiLib/issues) [⚡](https://github.com/CorgiTaco-MC/CorgiLib/issues/new)
 - [Cosmetic Armor Reworked](https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked) 🡆 [Issue Page](https://github.com/zlainsama/CosmeticArmorReworked/issues) [⚡](https://github.com/zlainsama/CosmeticArmorReworked/issues/new)
-- [Crafting Tweaks](https://www.curseforge.com/minecraft/mc-mods/crafting-tweaks) 🡆 [Issue Page]() [⚡]()
+- [Crafting Tweaks](https://www.curseforge.com/minecraft/mc-mods/crafting-tweaks) 🡆 [Issue Page](https://github.com/TwelveIterations/CraftingTweaks/issues) [⚡](https://github.com/TwelveIterations/CraftingTweaks/issues/new/choose)
 - [Crash Assistant](https://www.curseforge.com/minecraft/mc-mods/crash-assistant) 🡆 [Issue Page]() [⚡]()
 - [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) 🡆 [Issue Page]() [⚡]()
 - [Draconic Evolution](https://www.curseforge.com/minecraft/mc-mods/draconic-evolution) 🡆 [Issue Page]() [⚡]()
